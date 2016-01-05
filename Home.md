@@ -18,4 +18,4 @@ Pentru mai multe intrebari, va sta la dispozitie intreaga echipa si ne puteti co
 
 An example of a generated image:  
 
-![](https://www.google.ro/search?q=mandelbrot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjlooLY9ZLKAhUFFiwKHfjlCBYQ_AUIBygB&biw=1366&bih=643#imgrc=4PmFtHdBGBYLGM%3A)
+![](https://www.google.ro/search?q=mandelbrot&espv=2&biw=1366&bih=643&source=lnms&tbm=isch&sa=X&ved=0ahUKEwixwae3_5LKAhXmEXIKHdSaC8UQ_AUIBigB#imgrc=PvBkUrqoeHyZdM%3A)
