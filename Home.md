@@ -16,6 +16,6 @@ Pentru implementarea intregii functionalitati a proiectului am utilizat ca limba
 
 Pentru mai multe intrebari, va sta la dispozitie intreaga echipa si ne puteti contacta prin email. 
 
-An example of a generated image:  
+Un exemplu de imagine generata:  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/18/Mandelpart2.jpg)
